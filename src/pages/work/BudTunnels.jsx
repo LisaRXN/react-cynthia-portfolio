@@ -15,7 +15,7 @@ export function BudTunnels() {
       />
 
       <div className="m-auto md:px-10 mb-20">
-        <Carousel images={["bud-tunnels1.png", "budvar2.png"]} />
+        <Carousel images={["bud-tunnels1.webp", "budvar2.webp"]} />
       </div>
     </div>
   );

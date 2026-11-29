@@ -29,7 +29,7 @@ export function Amunas() {
         <meta property="og:url" content="https://mon-super-projet.com" />
         <meta
           property="og:image"
-          content="https://mon-super-projet.com/img/amunas-home.png"
+          content="https://mon-super-projet.com/img/amunas-home.webp"
         />
         <meta property="og:image:alt" content="Amunas Recovery" />
         <meta property="og:site_name" content="Amunas Recovery" />
@@ -44,34 +44,34 @@ export function Amunas() {
       />
 
       <div className="m-auto md:px-10 md:max-w-screen-2xl">
-        <Carousel images={["amunas1.png", "amunas6.png"]} />
+        <Carousel images={["amunas1.webp", "amunas6.webp"]} />
 
         {/* <div className="grid md:grid-cols-2 gap-y-5 gap-x-10">
-          <img src="/img/amunas1.png" className="flex-1 rounded-md" alt="" />
+          <img src="/img/amunas1.webp" className="flex-1 rounded-md" alt="" />
           <img src="
-          /img/amunas6.png" className="flex-1 rounded-md" alt="" />
+          /img/amunas6.webp" className="flex-1 rounded-md" alt="" />
         </div> */}
         <div className="mb-10 md:mb-20">
           <div className="w-full py-5 m-auto">
-            <img src="/img/amunas2-2.png" className="" alt="" />
+            <img src="/img/amunas2-2.webp" className="" alt="" />
           </div>
           <div className="hidden md:grid grid-cols-3 gap-y-5 gap-x-2">
-            <img src="/img/amunas3.png" alt="" className="rounded-lg" />
-            <img src="/img/amunas4.png" alt="" className="rounded-lg" />
-            <img src="/img/amunas5.png" alt="" className="rounded-lg" />
+            <img src="/img/amunas3.webp" alt="" className="rounded-lg" />
+            <img src="/img/amunas4.webp" alt="" className="rounded-lg" />
+            <img src="/img/amunas5.webp" alt="" className="rounded-lg" />
           </div>
           <div
             ref={carouselRef}
             className="carousel md:hidden h-[200px] carousel-center bg-zinc-900 rounded-box w-full space-x-4"
           >
             <div ref={itemRef} className="carousel-item" id="item1">
-              <img src="/img/amunas3.png" className="rounded-box" />
+              <img src="/img/amunas3.webp" className="rounded-box" />
             </div>
             <div className="carousel-item" id="item2">
-              <img src="/img/amunas4.png" className="rounded-box" />
+              <img src="/img/amunas4.webp" className="rounded-box" />
             </div>
             <div className="carousel-item" id="item3">
-              <img src="/img/amunas5.png" className="rounded-box" />
+              <img src="/img/amunas5.webp" className="rounded-box" />
             </div>
           </div>
           <div className="flex md:hidden w-full justify-center gap-2 py-2 cursor-pointer">

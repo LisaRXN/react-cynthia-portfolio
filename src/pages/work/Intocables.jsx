@@ -16,29 +16,29 @@ export function Intocables() {
       <div className="h-[180px] md:h-[600px] md:px-10 mb-20">
         <img
           className="rounded-lg h-full w-full object-cover"
-          src="/img/intocables0.png"
+          src="/img/intocables0.webp"
           alt=""
         />
       </div>
 
       <div className="grid md:grid-cols-2 gap-5 w-full md:px-10 mb-20">
-        <img className="rounded-lg" src="/img/intocables1.gif" alt="" />
-        <img className="rounded-lg" src="/img/intocables2.gif" alt="" />
-        <img className="rounded-lg" src="/img/intocables3.gif" alt="" />
-        <img className="rounded-lg" src="/img/intocables4.gif" alt="" />
+        <img className="rounded-lg" src="/img/intocables1.webp" alt="" />
+        <img className="rounded-lg" src="/img/intocables2.webp" alt="" />
+        <img className="rounded-lg" src="/img/intocables3.webp" alt="" />
+        <img className="rounded-lg" src="/img/intocables4.webp" alt="" />
       </div>
 
       <div className="grid md:grid-cols-2 md:h-[700px] w-full gap-y-10 gap-x-10 md:px-10 mb-20">
         <div className="h-[700px] w-full">
           <img
             className="rounded-lg h-[700px] w-full object-cover"
-            src="/img/intocables5.jpg"
+            src="/img/intocables5.webp"
           ></img>
         </div>
         <div className="h-[700px] w-full">
           <img
             className="rounded-lg h-[700px] w-full object-cover"
-            src="/img/intocables6.jpg"
+            src="/img/intocables6.webp"
           ></img>
         </div>
       </div>

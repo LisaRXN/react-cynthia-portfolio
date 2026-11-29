@@ -81,7 +81,7 @@ export function Home() {
           {/* Col 2: Amunas image + contact button */}
           <div className="flex-1 flex flex-col gap-10 h-full max-h-[600px] justify-between">
             <img
-              src="/img/amunas.png"
+              src="/img/amunas.webp"
               alt=""
               className="object-cover h-full max-h-[700px]"
             />
@@ -138,7 +138,7 @@ export function Home() {
         </div>
         <div className="flex-1 px-5 items-center justify-center">
           <Carousel
-            images={["amunas-home.png", "nayflex-home.png", "corazon-home.png"]}
+            images={["amunas-home.webp", "nayflex-home.webp", "corazon-home.webp"]}
           />
         </div>
       </div>
@@ -179,7 +179,7 @@ export function Home() {
             title={t("projects.project1.title")}
             subtitle="Cusqueña · Publicis"
             link="/amunas-recovery"
-            image="amunas-home.png"
+            image="amunas-home.webp"
             video="https://player.vimeo.com/video/937783428?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&autoplay=1&loop=1&muted=1&controls=0"
           />
           <hr className="bg-zinc-600 w-full my-10 h-[1px] border-none" />
@@ -189,7 +189,7 @@ export function Home() {
             title={t("projects.project4.title")}
             subtitle="Cusqueña · Publicis"
             link="/corazon-en-la-pansa"
-            image="corazon-home.png"
+            image="corazon-home.webp"
             video="https://player.vimeo.com/video/1068592834?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&autoplay=1&loop=1&muted=1&controls=0"
           />
           <hr className="bg-zinc-600 w-full my-10 h-[1px] border-none" />
@@ -199,7 +199,7 @@ export function Home() {
             title={t("projects.project2.title")}
             subtitle="Movistar · VML"
             link="/conectados"
-            image="conectados-home.png"
+            image="conectados-home.webp"
             video="https://player.vimeo.com/video/1068638578?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&autoplay=1&loop=1&muted=1&controls=0"
           />
           <hr className="bg-zinc-600 w-full my-10 h-[1px] border-none" />
@@ -209,7 +209,7 @@ export function Home() {
             title={t("projects.project3.title")}
             subtitle="Nayflex · Juju Agency"
             link="/nos-pasa"
-            image="nayflex-home.png"
+            image="nayflex-home.webp"
             video="https://player.vimeo.com/video/1068498974?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&autoplay=1&loop=1&muted=1&controls=0"
           />
           <hr className="bg-zinc-600 w-full my-10 h-[1px] border-none" />
@@ -219,7 +219,7 @@ export function Home() {
             title={t("projects.project7.title")}
             subtitle="Iniciativa idea · Ojo 2021"
             link="/las-intocables"
-            image="intocables-home.png"
+            image="intocables-home.webp"
             video="https://player.vimeo.com/video/704338668?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&autoplay=1&loop=1&muted=1&controls=0"
           />
           <hr className="bg-zinc-600 w-full my-10 h-[1px] border-none" />
@@ -229,7 +229,7 @@ export function Home() {
             title={t("projects.project5.title")}
             subtitle="Cusqueña · Publicis"
             link="/sabores-que-conquistan-el-mundo"
-            image="sabores-home.png"
+            image="sabores-home.webp"
             video="https://www.youtube.com/embed/J_nmEMGxbZQ?autoplay=1&loop=1&mute=1&controls=0&modestbranding=1"
           />
           <hr className="bg-zinc-600 w-full my-10 h-[1px] border-none" />
@@ -239,7 +239,7 @@ export function Home() {
             title={t("projects.project9.title")}
             subtitle="Budweiser · Publicis"
             link="/bud-tunnels"
-            image="bud-tunnels-home.png"
+            image="bud-tunnels-home.webp"
             video="https://player.vimeo.com/video/1068500493?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&autoplay=1&loop=1&muted=1&controls=0"
           />
           <hr className="bg-zinc-600 w-full my-10 h-[1px] border-none" />
@@ -249,7 +249,7 @@ export function Home() {
             title={t("projects.project8.title")}
             subtitle="Budweiser · Publicis"
             link="/bud-var"
-            image="budvar-home.png"
+            image="budvar-home.webp"
             video="https://player.vimeo.com/video/1068500225?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&autoplay=1&loop=1&muted=1&controls=0"
           />
           <hr className="bg-zinc-600 w-full my-10 h-[1px] border-none" />
@@ -259,7 +259,7 @@ export function Home() {
             title={t("projects.project10.title")}
             subtitle="Budweiser · Publicis"
             link="/open-football"
-            image="open-home.jpg"
+            image="open-home.webp"
           />
           <hr className="bg-zinc-600 w-full my-10 h-[1px] border-none" />
 
@@ -268,7 +268,7 @@ export function Home() {
             title={t("projects.project11.title")}
             subtitle="Mimaskot · Circus"
             link="/mimaskot"
-            image="mimaskot-home.png"
+            image="mimaskot-home.webp"
             video="https://player.vimeo.com/video/1068501493?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&autoplay=1&loop=1&muted=1&controls=0"
           />
           <hr className="bg-zinc-600 w-full my-10 h-[1px] border-none" />
@@ -278,7 +278,7 @@ export function Home() {
             title={t("projects.project6.title")}
             subtitle="Gloria · Juju Agency"
             link="/navidad"
-            image="navidad-home2.png"
+            image="navidad-home2.webp"
             video="https://player.vimeo.com/video/1068499267?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&autoplay=1&loop=1&muted=1&controls=0"
           />
           <hr className="bg-zinc-600 w-full my-10 h-[1px] border-none" />
@@ -372,12 +372,12 @@ export function Home() {
             <div className="flex justify-center lg:justify-center">
               <div className="relative w-[280px] md:w-[300px] aspect-[3/4] rounded-2xl overflow-hidden group cursor-default">
                 <img
-                  src="/img/cynthia.jpeg"
+                  src="/img/cynthia.webp"
                   className="absolute inset-0 w-full h-full object-cover transition-opacity duration-700 group-hover:opacity-0"
                   alt="Cynthia Alarcón"
                 />
                 <img
-                  src="/img/cynthia2.jpeg"
+                  src="/img/cynthia2.webp"
                   className="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700 group-hover:opacity-100"
                   alt="Cynthia Alarcón"
                 />
