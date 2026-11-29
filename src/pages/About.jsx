@@ -63,7 +63,7 @@ export function About() {
 
           <div className="relative h-[400px] w-[250px] ">
             <img
-              src="/img/cynthia.jpeg"
+              src="/img/cynthia.webp"
               className="absolute top-0 left-0 z-20 h-full w-full object-cover shadow-md"
               alt=""
             />

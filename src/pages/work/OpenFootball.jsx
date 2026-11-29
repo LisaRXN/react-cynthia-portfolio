@@ -44,10 +44,10 @@ export function OpenFootball() {
       </div>
 
       <div className="grid md:grid-cols-2 gap-10 mb-10">
-        <img src="/img/open3.jpg" className="w-full h-auto rounded-lg" alt="" />
-        <img src="/img/open4.png" className="w-full h-auto rounded-lg" alt="" />
+        <img src="/img/open3.webp" className="w-full h-auto rounded-lg" alt="" />
+        <img src="/img/open4.webp" className="w-full h-auto rounded-lg" alt="" />
       </div>
-      <Carousel images={["open1.jpg", "open2.png"]} />
+      <Carousel images={["open1.webp", "open2.webp"]} />
     </div>
   );
 }
